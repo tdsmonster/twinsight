@@ -1,0 +1,21 @@
+[package]
+name = "rust_fast_capture"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_fast_capture"
+crate-type = ["cdylib"]
+
+[dependencies]
+parking_lot = "0.12"
+pyo3 = { version = "0.23", features = ["extension-module"] }
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct3D",
+    "Win32_Media",
+    "Win32_System_Threading"
+] }

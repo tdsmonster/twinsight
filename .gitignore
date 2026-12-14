@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+*.log.*
+
+# Rust
+client/rust_capture/target/
+
+# Models / binaries (bring your own)
+models/
+*.engine
+*.onnx
+*.pt
+*.pyd
+*.dll
+
+# Local configs / captures
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
